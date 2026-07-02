@@ -16,6 +16,15 @@ import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ServicesTruckVanUpfittingRouteImport } from './routes/services/truck-van-upfitting'
+import { Route as ServicesMediaProductionRouteImport } from './routes/services/media-production'
+import { Route as ServicesManufacturerRepresentationRouteImport } from './routes/services/manufacturer-representation'
+import { Route as ServicesIndustrialPhotographyRouteImport } from './routes/services/industrial-photography'
+import { Route as ServicesIndustrialMarketingRouteImport } from './routes/services/industrial-marketing'
+import { Route as ServicesFleetCustomizationRouteImport } from './routes/services/fleet-customization'
+import { Route as ServicesConsultingAdvisoryRouteImport } from './routes/services/consulting-advisory'
+import { Route as ServicesCommercialVideographyRouteImport } from './routes/services/commercial-videography'
+import { Route as ServicesCommercialAccessoriesRouteImport } from './routes/services/commercial-accessories'
 
 const TestimonialsRoute = TestimonialsRouteImport.update({
   id: '/testimonials',
@@ -52,6 +61,59 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesTruckVanUpfittingRoute =
+  ServicesTruckVanUpfittingRouteImport.update({
+    id: '/services/truck-van-upfitting',
+    path: '/services/truck-van-upfitting',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesMediaProductionRoute = ServicesMediaProductionRouteImport.update({
+  id: '/services/media-production',
+  path: '/services/media-production',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesManufacturerRepresentationRoute =
+  ServicesManufacturerRepresentationRouteImport.update({
+    id: '/services/manufacturer-representation',
+    path: '/services/manufacturer-representation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesIndustrialPhotographyRoute =
+  ServicesIndustrialPhotographyRouteImport.update({
+    id: '/services/industrial-photography',
+    path: '/services/industrial-photography',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesIndustrialMarketingRoute =
+  ServicesIndustrialMarketingRouteImport.update({
+    id: '/services/industrial-marketing',
+    path: '/services/industrial-marketing',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesFleetCustomizationRoute =
+  ServicesFleetCustomizationRouteImport.update({
+    id: '/services/fleet-customization',
+    path: '/services/fleet-customization',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesConsultingAdvisoryRoute =
+  ServicesConsultingAdvisoryRouteImport.update({
+    id: '/services/consulting-advisory',
+    path: '/services/consulting-advisory',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesCommercialVideographyRoute =
+  ServicesCommercialVideographyRouteImport.update({
+    id: '/services/commercial-videography',
+    path: '/services/commercial-videography',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServicesCommercialAccessoriesRoute =
+  ServicesCommercialAccessoriesRouteImport.update({
+    id: '/services/commercial-accessories',
+    path: '/services/commercial-accessories',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +123,15 @@ export interface FileRoutesByFullPath {
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
   '/testimonials': typeof TestimonialsRoute
+  '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
+  '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
+  '/services/consulting-advisory': typeof ServicesConsultingAdvisoryRoute
+  '/services/fleet-customization': typeof ServicesFleetCustomizationRoute
+  '/services/industrial-marketing': typeof ServicesIndustrialMarketingRoute
+  '/services/industrial-photography': typeof ServicesIndustrialPhotographyRoute
+  '/services/manufacturer-representation': typeof ServicesManufacturerRepresentationRoute
+  '/services/media-production': typeof ServicesMediaProductionRoute
+  '/services/truck-van-upfitting': typeof ServicesTruckVanUpfittingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +141,15 @@ export interface FileRoutesByTo {
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
   '/testimonials': typeof TestimonialsRoute
+  '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
+  '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
+  '/services/consulting-advisory': typeof ServicesConsultingAdvisoryRoute
+  '/services/fleet-customization': typeof ServicesFleetCustomizationRoute
+  '/services/industrial-marketing': typeof ServicesIndustrialMarketingRoute
+  '/services/industrial-photography': typeof ServicesIndustrialPhotographyRoute
+  '/services/manufacturer-representation': typeof ServicesManufacturerRepresentationRoute
+  '/services/media-production': typeof ServicesMediaProductionRoute
+  '/services/truck-van-upfitting': typeof ServicesTruckVanUpfittingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +160,15 @@ export interface FileRoutesById {
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
   '/testimonials': typeof TestimonialsRoute
+  '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
+  '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
+  '/services/consulting-advisory': typeof ServicesConsultingAdvisoryRoute
+  '/services/fleet-customization': typeof ServicesFleetCustomizationRoute
+  '/services/industrial-marketing': typeof ServicesIndustrialMarketingRoute
+  '/services/industrial-photography': typeof ServicesIndustrialPhotographyRoute
+  '/services/manufacturer-representation': typeof ServicesManufacturerRepresentationRoute
+  '/services/media-production': typeof ServicesMediaProductionRoute
+  '/services/truck-van-upfitting': typeof ServicesTruckVanUpfittingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +180,15 @@ export interface FileRouteTypes {
     | '/portfolio'
     | '/process'
     | '/testimonials'
+    | '/services/commercial-accessories'
+    | '/services/commercial-videography'
+    | '/services/consulting-advisory'
+    | '/services/fleet-customization'
+    | '/services/industrial-marketing'
+    | '/services/industrial-photography'
+    | '/services/manufacturer-representation'
+    | '/services/media-production'
+    | '/services/truck-van-upfitting'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +198,15 @@ export interface FileRouteTypes {
     | '/portfolio'
     | '/process'
     | '/testimonials'
+    | '/services/commercial-accessories'
+    | '/services/commercial-videography'
+    | '/services/consulting-advisory'
+    | '/services/fleet-customization'
+    | '/services/industrial-marketing'
+    | '/services/industrial-photography'
+    | '/services/manufacturer-representation'
+    | '/services/media-production'
+    | '/services/truck-van-upfitting'
   id:
     | '__root__'
     | '/'
@@ -109,6 +216,15 @@ export interface FileRouteTypes {
     | '/portfolio'
     | '/process'
     | '/testimonials'
+    | '/services/commercial-accessories'
+    | '/services/commercial-videography'
+    | '/services/consulting-advisory'
+    | '/services/fleet-customization'
+    | '/services/industrial-marketing'
+    | '/services/industrial-photography'
+    | '/services/manufacturer-representation'
+    | '/services/media-production'
+    | '/services/truck-van-upfitting'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +235,15 @@ export interface RootRouteChildren {
   PortfolioRoute: typeof PortfolioRoute
   ProcessRoute: typeof ProcessRoute
   TestimonialsRoute: typeof TestimonialsRoute
+  ServicesCommercialAccessoriesRoute: typeof ServicesCommercialAccessoriesRoute
+  ServicesCommercialVideographyRoute: typeof ServicesCommercialVideographyRoute
+  ServicesConsultingAdvisoryRoute: typeof ServicesConsultingAdvisoryRoute
+  ServicesFleetCustomizationRoute: typeof ServicesFleetCustomizationRoute
+  ServicesIndustrialMarketingRoute: typeof ServicesIndustrialMarketingRoute
+  ServicesIndustrialPhotographyRoute: typeof ServicesIndustrialPhotographyRoute
+  ServicesManufacturerRepresentationRoute: typeof ServicesManufacturerRepresentationRoute
+  ServicesMediaProductionRoute: typeof ServicesMediaProductionRoute
+  ServicesTruckVanUpfittingRoute: typeof ServicesTruckVanUpfittingRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +297,69 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/truck-van-upfitting': {
+      id: '/services/truck-van-upfitting'
+      path: '/services/truck-van-upfitting'
+      fullPath: '/services/truck-van-upfitting'
+      preLoaderRoute: typeof ServicesTruckVanUpfittingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/media-production': {
+      id: '/services/media-production'
+      path: '/services/media-production'
+      fullPath: '/services/media-production'
+      preLoaderRoute: typeof ServicesMediaProductionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/manufacturer-representation': {
+      id: '/services/manufacturer-representation'
+      path: '/services/manufacturer-representation'
+      fullPath: '/services/manufacturer-representation'
+      preLoaderRoute: typeof ServicesManufacturerRepresentationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/industrial-photography': {
+      id: '/services/industrial-photography'
+      path: '/services/industrial-photography'
+      fullPath: '/services/industrial-photography'
+      preLoaderRoute: typeof ServicesIndustrialPhotographyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/industrial-marketing': {
+      id: '/services/industrial-marketing'
+      path: '/services/industrial-marketing'
+      fullPath: '/services/industrial-marketing'
+      preLoaderRoute: typeof ServicesIndustrialMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/fleet-customization': {
+      id: '/services/fleet-customization'
+      path: '/services/fleet-customization'
+      fullPath: '/services/fleet-customization'
+      preLoaderRoute: typeof ServicesFleetCustomizationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/consulting-advisory': {
+      id: '/services/consulting-advisory'
+      path: '/services/consulting-advisory'
+      fullPath: '/services/consulting-advisory'
+      preLoaderRoute: typeof ServicesConsultingAdvisoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/commercial-videography': {
+      id: '/services/commercial-videography'
+      path: '/services/commercial-videography'
+      fullPath: '/services/commercial-videography'
+      preLoaderRoute: typeof ServicesCommercialVideographyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/commercial-accessories': {
+      id: '/services/commercial-accessories'
+      path: '/services/commercial-accessories'
+      fullPath: '/services/commercial-accessories'
+      preLoaderRoute: typeof ServicesCommercialAccessoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +371,16 @@ const rootRouteChildren: RootRouteChildren = {
   PortfolioRoute: PortfolioRoute,
   ProcessRoute: ProcessRoute,
   TestimonialsRoute: TestimonialsRoute,
+  ServicesCommercialAccessoriesRoute: ServicesCommercialAccessoriesRoute,
+  ServicesCommercialVideographyRoute: ServicesCommercialVideographyRoute,
+  ServicesConsultingAdvisoryRoute: ServicesConsultingAdvisoryRoute,
+  ServicesFleetCustomizationRoute: ServicesFleetCustomizationRoute,
+  ServicesIndustrialMarketingRoute: ServicesIndustrialMarketingRoute,
+  ServicesIndustrialPhotographyRoute: ServicesIndustrialPhotographyRoute,
+  ServicesManufacturerRepresentationRoute:
+    ServicesManufacturerRepresentationRoute,
+  ServicesMediaProductionRoute: ServicesMediaProductionRoute,
+  ServicesTruckVanUpfittingRoute: ServicesTruckVanUpfittingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

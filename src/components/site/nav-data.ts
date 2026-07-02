@@ -10,14 +10,15 @@ export const SERVICES = [
   { title: "Commercial Media Production", path: "/services/media-production", short: "Media Production" },
 ] as const;
 
-export const PRIMARY_NAV = [
+export type NavItem = { label: string; path: string; isServices?: boolean };
+export const PRIMARY_NAV: NavItem[] = [
   { label: "Work", path: "/portfolio" },
   { label: "Services", path: "/services/truck-van-upfitting", isServices: true },
   { label: "Industries", path: "/industries" },
   { label: "Process", path: "/process" },
   { label: "About", path: "/about" },
   { label: "Contact", path: "/contact" },
-] as const;
+];
 
 export const INDUSTRIES = [
   { name: "Construction", desc: "Reinforced beds, tool storage, and rugged upfits built for the jobsite grind." },

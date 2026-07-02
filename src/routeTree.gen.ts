@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as TestimonialsRouteImport } from './routes/testimonials'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ProcessRouteImport } from './routes/process'
 import { Route as PortfolioRouteImport } from './routes/portfolio'
 import { Route as IndustriesRouteImport } from './routes/industries'
@@ -29,6 +30,11 @@ import { Route as ServicesCommercialAccessoriesRouteImport } from './routes/serv
 const TestimonialsRoute = TestimonialsRouteImport.update({
   id: '/testimonials',
   path: '/testimonials',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProcessRoute = ProcessRouteImport.update({
@@ -122,6 +128,7 @@ export interface FileRoutesByFullPath {
   '/industries': typeof IndustriesRoute
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/testimonials': typeof TestimonialsRoute
   '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
   '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
@@ -140,6 +147,7 @@ export interface FileRoutesByTo {
   '/industries': typeof IndustriesRoute
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/testimonials': typeof TestimonialsRoute
   '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
   '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
@@ -159,6 +167,7 @@ export interface FileRoutesById {
   '/industries': typeof IndustriesRoute
   '/portfolio': typeof PortfolioRoute
   '/process': typeof ProcessRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/testimonials': typeof TestimonialsRoute
   '/services/commercial-accessories': typeof ServicesCommercialAccessoriesRoute
   '/services/commercial-videography': typeof ServicesCommercialVideographyRoute
@@ -179,6 +188,7 @@ export interface FileRouteTypes {
     | '/industries'
     | '/portfolio'
     | '/process'
+    | '/sitemap.xml'
     | '/testimonials'
     | '/services/commercial-accessories'
     | '/services/commercial-videography'
@@ -197,6 +207,7 @@ export interface FileRouteTypes {
     | '/industries'
     | '/portfolio'
     | '/process'
+    | '/sitemap.xml'
     | '/testimonials'
     | '/services/commercial-accessories'
     | '/services/commercial-videography'
@@ -215,6 +226,7 @@ export interface FileRouteTypes {
     | '/industries'
     | '/portfolio'
     | '/process'
+    | '/sitemap.xml'
     | '/testimonials'
     | '/services/commercial-accessories'
     | '/services/commercial-videography'
@@ -234,6 +246,7 @@ export interface RootRouteChildren {
   IndustriesRoute: typeof IndustriesRoute
   PortfolioRoute: typeof PortfolioRoute
   ProcessRoute: typeof ProcessRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TestimonialsRoute: typeof TestimonialsRoute
   ServicesCommercialAccessoriesRoute: typeof ServicesCommercialAccessoriesRoute
   ServicesCommercialVideographyRoute: typeof ServicesCommercialVideographyRoute
@@ -253,6 +266,13 @@ declare module '@tanstack/react-router' {
       path: '/testimonials'
       fullPath: '/testimonials'
       preLoaderRoute: typeof TestimonialsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/process': {
@@ -370,6 +390,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndustriesRoute: IndustriesRoute,
   PortfolioRoute: PortfolioRoute,
   ProcessRoute: ProcessRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   TestimonialsRoute: TestimonialsRoute,
   ServicesCommercialAccessoriesRoute: ServicesCommercialAccessoriesRoute,
   ServicesCommercialVideographyRoute: ServicesCommercialVideographyRoute,
